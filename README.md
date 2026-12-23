@@ -60,12 +60,23 @@ Ready-to-run builds for Windows, macOS and Linux, on both Intel/AMD and ARM, are
 push to `main`. Each download is one self-contained executable: no .NET install is needed.
 
 ```bash
-tar -xzf AVABerzerk-linux-arm64.tar.gz     # or linux-x64, linux-arm, osx-arm64, osx-x64
+tar -xzf AVABerzerk-linux-arm64.tar.gz     # or linux-x64, linux-arm
 ./AVABerzerk
 ```
 
-On Windows, unzip `AVABerzerk-win-x64.zip` (or `-win-arm64`, `-win-x86`) and run `AVABerzerk.exe`. On
-macOS, if Gatekeeper refuses to open it, run `xattr -d com.apple.quarantine AVABerzerk` once.
+- **Windows**: unzip `AVABerzerk-win-x64.zip` (or `-win-arm64`, `-win-x86`) and run `AVABerzerk.exe`.
+- **macOS**: untar `AVABerzerk-osx-arm64.tar.gz` (Apple silicon) or `-osx-x64` (Intel) and open `AVABerzerk.app`. It isn't
+  signed with an Apple developer ID, so the first time macOS won't open it: choose **Done**, then open
+  **System Settings › Privacy & Security**, scroll down to the note about AVABerzerk and click **Open Anyway**. If macOS
+  says instead that the app "is damaged and can't be opened", clear the download mark once in Terminal, in the
+  folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVABerzerk.app
+  ```
+- **Linux**: untar and run `./AVABerzerk`. To put it in the app launcher with its icon, run
+  `./AVABerzerk install-desktop` once (`uninstall-desktop` takes it out; after moving the game, install again).
+
+`AVABerzerk --version` prints the version and exits.
 
 ### Linux: sound and gamepads
 

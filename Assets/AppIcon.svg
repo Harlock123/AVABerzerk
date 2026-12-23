@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVABerzerk's icon: glowing maze walls, a laser bolt crossing the room and a round robot with an antenna in its
+       path, on a near-black tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after
+       changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10142a"/>
+      <stop offset="1" stop-color="#05060e"/>
+    </linearGradient>
+    <linearGradient id="robot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#e09a10"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- the maze's walls, with a soft glow -->
+  <g fill="none" stroke-linecap="square">
+    <path d="M40 40 H112 M144 40 H216 V112 M40 40 V216 H112 M216 144 V216 H144 M88 88 V152" stroke="#2a5aff" stroke-opacity="0.35" stroke-width="22"/>
+    <path d="M40 40 H112 M144 40 H216 V112 M40 40 V216 H112 M216 144 V216 H144 M88 88 V152" stroke="#5a8aff" stroke-width="10"/>
+  </g>
+  <!-- the laser bolt -->
+  <path d="M104 172 H150" stroke="#ff4a6a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M104 172 H150" stroke="#ffd0d8" stroke-width="3" stroke-linecap="round"/>
+  <!-- the robot: a dome head with an antenna and a visor, a body and two legs -->
+  <line x1="168" y1="70" x2="168" y2="92" stroke="#ffe066" stroke-width="5"/>
+  <circle cx="168" cy="66" r="7" fill="#ff4a6a"/>
+  <path d="M140 122 A28 28 0 0 1 196 122 Z" fill="url(#robot)" stroke="#05060e" stroke-width="4"/>
+  <rect x="148" y="104" width="40" height="11" rx="5" fill="#05060e"/>
+  <circle cx="160" cy="109.5" r="3.5" fill="#ff4a6a"/>
+  <circle cx="176" cy="109.5" r="3.5" fill="#ff4a6a"/>
+  <rect x="142" y="124" width="52" height="44" rx="8" fill="url(#robot)" stroke="#05060e" stroke-width="4"/>
+  <rect x="148" y="168" width="14" height="26" rx="3" fill="#e09a10" stroke="#05060e" stroke-width="3"/>
+  <rect x="174" y="168" width="14" height="26" rx="3" fill="#e09a10" stroke="#05060e" stroke-width="3"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#5a6ab0" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
